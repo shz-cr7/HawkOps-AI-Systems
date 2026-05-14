@@ -1,0 +1,1253 @@
+{
+  "name": "Client Onboarding",
+  "nodes": [
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "id-1",
+              "name": "Form URL",
+              "value": "={{ $json['Form Link'] }}",
+              "type": "string"
+            },
+            {
+              "id": "id-2",
+              "name": "Email",
+              "value": "={{ $json.Email }}",
+              "type": "string"
+            },
+            {
+              "id": "id-3",
+              "name": "Slack Channel",
+              "value": "Onboarding",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      },
+      "id": "666966b5-2b68-4b1a-88f2-1f0d7bccb0ec",
+      "name": "Workflow Configuration",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        -2272,
+        176
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "appendOrUpdate",
+        "documentId": {
+          "__rl": true,
+          "value": "1nmfF1WcBR4-xx99TaZWSvjJgGCtODOFHpghe-hH2uP0",
+          "mode": "list",
+          "cachedResultName": "Client CRM",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1nmfF1WcBR4-xx99TaZWSvjJgGCtODOFHpghe-hH2uP0/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "gid=0",
+          "mode": "list",
+          "cachedResultName": "Sheet1",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1nmfF1WcBR4-xx99TaZWSvjJgGCtODOFHpghe-hH2uP0/edit#gid=0"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "Client ID": "={{ $json['Client ID'] }}",
+            "Company": "={{ $json.Company }}",
+            "Contact Name": "={{ $json['Contact Name'] }}",
+            "Email": "={{ $json.Email }}",
+            "Phone": "={{ $json.Phone }}",
+            "Industry": "={{ $json.Industry }}",
+            "Source": "={{ $json.Source }}",
+            "Status": "={{ $json.Status }}",
+            "Start Date": "={{ $json['Start Date'] }}",
+            "Docs Sent": "={{ $json['Docs Sent'] }}",
+            "Docs Completed": "={{ $json['Docs Completed'] }}",
+            "Onboarding Deadline": "={{ $json['Onboarding Deadline'] }}",
+            "Day 1 Email": "={{ $json['Day 1 Email'] }}",
+            "Day 3 Email": "={{ $json['Day 3 Email'] }}",
+            "Day 7 Email": "={{ $json['Day 7 Email'] }}",
+            "Notes": "={{ $json.Notes }}",
+            "Priority": "={{ $json.Priority }}",
+            "Plan": "={{ $json.Plan }}",
+            "Monthly Value": "={{ $json['Monthly Value'] }}",
+            "Payment Status": "={{ $json['Payment Status'] }}"
+          },
+          "matchingColumns": [
+            "Client ID"
+          ],
+          "schema": [
+            {
+              "id": "Client ID",
+              "displayName": "Client ID",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Company",
+              "displayName": "Company",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Contact Name",
+              "displayName": "Contact Name",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Email",
+              "displayName": "Email",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Phone",
+              "displayName": "Phone",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Industry",
+              "displayName": "Industry",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Source",
+              "displayName": "Source",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Status",
+              "displayName": "Status",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Start Date",
+              "displayName": "Start Date",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Docs Sent",
+              "displayName": "Docs Sent",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Docs Completed",
+              "displayName": "Docs Completed",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Onboarding Deadline",
+              "displayName": "Onboarding Deadline",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Day 1 Email",
+              "displayName": "Day 1 Email",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Day 3 Email",
+              "displayName": "Day 3 Email",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Day 7 Email",
+              "displayName": "Day 7 Email",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Notes",
+              "displayName": "Notes",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Priority",
+              "displayName": "Priority",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Plan",
+              "displayName": "Plan",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Monthly Value",
+              "displayName": "Monthly Value",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Payment Status",
+              "displayName": "Payment Status",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "id": "c8cec561-98e1-4750-961c-dc3f05cc75de",
+      "name": "Store Customer Data",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        -2048,
+        80
+      ],
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "YOUR_CREDENTIAL_ID",
+          "name": "Google Sheets account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "mode": "id",
+          "value": "gpt-4o-mini"
+        },
+        "responses": {
+          "values": [
+            {
+              "content": "=Customer Name: {{ $json['Contact Name'] }}\nCustomer Email: {{ $json.Email }}\nCompany: {{ $json.Company }}\nIndustry: {{ $json.Industry }}\n\nYou are an onboarding communication engine for HawkOps AI, a premium AI automation agency.\nYour job is to generate a concise, professional, high-trust welcome email for a new client.\n\nThe email must:\n- Clearly introduce HawkOps AI\n- Be signed by Shahzaan Sheikh (Founder, HawkOps AI)\n- Establish authority and confidence\n- Set expectations for the onboarding process\n- Create urgency and momentum\n- Instruct the client to complete the onboarding form immediately\n\nTone:\nConfident, founder-level, calm, precise, not casual, not fluffy.\n\nStructure the email as:\n1. Strong opening acknowledging partnership\n2. One paragraph explaining what HawkOps AI will deliver and why the process matters\n3. Clear instruction to complete the onboarding form with a deadline\n4. Brief reassurance of support\n5. Professional signature\n\nNever use emojis. Never use slang. Never sound like customer support.\nWrite like a serious operations founder building long-term partnerships.\n"
+            }
+          ]
+        },
+        "builtInTools": {},
+        "options": {
+          "instructions": "You are a customer success specialist creating personalized welcome emails.\n\nYour task is to:\n1. Create a warm, professional welcome email\n2. Personalize it based on the customer data provided\n3. Introduce the company and key benefits\n4. Set expectations for the onboarding process\n5. Include a clear call-to-action\n\nReturn ONLY the email body in HTML format, ready to send."
+        }
+      },
+      "id": "770fbd90-29c2-4020-ab2f-2bc03b562fea",
+      "name": "Generate Welcome Email",
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 2,
+      "position": [
+        -1824,
+        80
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "YOUR_CREDENTIAL_ID",
+          "name": "n8n free OpenAI API credits"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "sendTo": "={{ $('Store Customer Data').item.json.Email }}",
+        "subject": "Welcome to HawkOps AI!",
+        "message": "={{ $json.output[0].content[0].text }}",
+        "options": {}
+      },
+      "id": "8f42fd62-a5ee-4871-82ce-a2d445bde46f",
+      "name": "Send Day 1 Email",
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.1,
+      "position": [
+        -1472,
+        80
+      ],
+      "webhookId": "9a84eca1-bafe-4334-855f-315c41b3df51",
+      "credentials": {
+        "gmailOAuth2": {
+          "id": "YOUR_CREDENTIAL_ID",
+          "name": "Gmail account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "mode": "id",
+          "value": "gpt-4o-mini"
+        },
+        "responses": {
+          "values": [
+            {
+              "content": "=Customer Name: {{ $json['Contact Name'] }}\nCustomer Email: {{ $json.Email }}\nCompany: {{ $json.Company }}\nIndustry: {{ $json.Industry }}"
+            }
+          ]
+        },
+        "builtInTools": {},
+        "options": {
+          "instructions": "You are a customer success specialist following up with new customers.\n\nYour task is to:\n1. Create a friendly follow-up email (Day 3 of onboarding)\n2. Check in on their progress\n3. Include the document collection form link\n4. Encourage them to complete the form\n5. Offer assistance if needed\n\nReturn ONLY the email body in HTML format, ready to send."
+        }
+      },
+      "id": "6d91efe4-6c70-4993-b0c7-e913fce176fd",
+      "name": "Generate Day 3 Email",
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 2,
+      "position": [
+        -1024,
+        80
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "YOUR_CREDENTIAL_ID",
+          "name": "n8n free OpenAI API credits"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "sendTo": "={{ $('Store Customer Data').item.json.Email }}",
+        "subject": "Quick Check-in: Complete Your Onboarding",
+        "message": "={{ $json.output[0].content[0].text }}",
+        "options": {}
+      },
+      "id": "55b7796f-2c4d-4680-a200-f02c937798cd",
+      "name": "Send Day 3 Email with Form",
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.1,
+      "position": [
+        -672,
+        80
+      ],
+      "webhookId": "74116d16-58cc-4c91-91f7-aef043bde24b",
+      "credentials": {
+        "gmailOAuth2": {
+          "id": "YOUR_CREDENTIAL_ID",
+          "name": "Gmail account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "loose",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "id-1",
+              "leftValue": "={{ $('Store Customer Data').item.json['Docs Completed'] }}",
+              "rightValue": true,
+              "operator": {
+                "type": "boolean",
+                "operation": "equals"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "looseTypeValidation": true,
+        "options": {}
+      },
+      "id": "2d1f7ad4-2810-4170-a71d-f15f21fa2080",
+      "name": "Check Form Completion",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        -224,
+        80
+      ]
+    },
+    {
+      "parameters": {
+        "sendTo": "={{ $('Store Customer Data').item.json.Email }}",
+        "subject": "Reminder: Complete Your Onboarding Documents",
+        "message": "=Hi {{ $('Store Customer Data').item.json['Contact Name'] }},<br><br>We noticed you haven't completed your onboarding documents yet. Please take a moment to fill out the form:{{ $('Workflow Configuration').item.json['Form Link'] }} <br><br>If you need any assistance, feel free to reach out!<br><br>Best regards - Shahzaan",
+        "options": {}
+      },
+      "id": "fb16cfe7-cb9d-4f86-8cab-ae3e00674394",
+      "name": "Send Reminder Email",
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.1,
+      "position": [
+        16,
+        -16
+      ],
+      "webhookId": "680a9ea5-d8bc-4800-979b-e9902f0fe79e",
+      "credentials": {
+        "gmailOAuth2": {
+          "id": "YOUR_CREDENTIAL_ID",
+          "name": "Gmail account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "amount": 1,
+        "unit": "days"
+      },
+      "id": "27215df7-df4b-478f-897e-913b651d881b",
+      "name": "Wait Until Day 7",
+      "type": "n8n-nodes-base.wait",
+      "typeVersion": 1.1,
+      "position": [
+        256,
+        96
+      ],
+      "webhookId": "28f6ce7e-5ec8-479a-ab08-f08c0ae17f5f",
+      "disabled": true
+    },
+    {
+      "parameters": {
+        "modelId": {
+          "mode": "id",
+          "value": "gpt-4o-mini"
+        },
+        "responses": {
+          "values": [
+            {
+              "content": "=Customer Name: {{ $json['Contact Name'] }}\nCustomer Email: {{ $json.Email }}\nCompany: {{ $json.Company }}\nIndustry: {{ $json.Industry }}"
+            }
+          ]
+        },
+        "builtInTools": {},
+        "options": {
+          "instructions": "You are a customer success specialist sending the final onboarding email (Day 7).\n\nYour task is to:\n1. Create a comprehensive follow-up email\n2. Summarize the onboarding journey\n3. Provide next steps and resources\n4. Encourage engagement with the platform\n5. Offer ongoing support\n\nReturn ONLY the email body in HTML format, ready to send."
+        }
+      },
+      "id": "6007d399-6b4d-48d0-a663-46fa625ae1ee",
+      "name": "Generate Day 7 Email",
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 2,
+      "position": [
+        480,
+        96
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "YOUR_CREDENTIAL_ID",
+          "name": "n8n free OpenAI API credits"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "sendTo": "={{ $('Store Customer Data').item.json.Email }}",
+        "subject": "Your Onboarding Journey: Next Steps",
+        "message": "={{ $json.output[0].content[0].text }}",
+        "options": {}
+      },
+      "id": "e8dd3aa5-9c77-49d6-b8c5-62fa5e4a4b71",
+      "name": "Send Day 7 Email",
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.1,
+      "position": [
+        816,
+        96
+      ],
+      "webhookId": "fc93ae38-2601-4118-a054-bd5d7711ea08",
+      "credentials": {
+        "gmailOAuth2": {
+          "id": "YOUR_CREDENTIAL_ID",
+          "name": "Gmail account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsCode": "return $input.all().map(item => {\n  const customer = item.json;\n\n  const slackMessage = {\n    name: customer[\"Contact Name\"] || 'N/A',\n    email: customer[\"Email\"] || 'N/A',\n    company: customer[\"Company\"] || 'N/A',\n    industry: customer[\"Industry\"] || 'N/A',\n    onboardingStatus: 'Day 1 - Welcome Email Sent',\n    formattedText: `\ud83c\udf89 *New Customer Onboarded*\\n\\n*Name:* ${customer[\"Contact Name\"] || 'N/A'}\\n*Email:* ${customer[\"Email\"] || 'N/A'}\\n*Company:* ${customer[\"Company\"] || 'N/A'}\\n*Industry:* ${customer[\"Industry\"] || 'N/A'}\\n*Onboarding Status:* Day 1 - Welcome Email Sent`\n  };\n  \n  return {\n    json: slackMessage\n  };\n});"
+      },
+      "id": "a839d2da-3bd1-4526-8037-74cef285a6e3",
+      "name": "Prepare Slack Message",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -2048,
+        272
+      ]
+    },
+    {
+      "parameters": {
+        "authentication": "oAuth2",
+        "select": "channel",
+        "channelId": {
+          "__rl": true,
+          "value": "={{ $('Workflow Configuration').item.json['Slack Channel'] }}",
+          "mode": "name"
+        },
+        "text": "={{ $json.formattedText }}",
+        "otherOptions": {}
+      },
+      "id": "bda2c317-b1c4-4627-8954-623f92eaf3f6",
+      "name": "Notify Account Manager",
+      "type": "n8n-nodes-base.slack",
+      "typeVersion": 2.3,
+      "position": [
+        -1760,
+        272
+      ],
+      "webhookId": "31f8461c-6690-43cd-94d9-1ca267eacd4c",
+      "credentials": {
+        "slackOAuth2Api": {
+          "id": "YOUR_CREDENTIAL_ID",
+          "name": "Slack account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "triggerAtHour": 9
+            }
+          ]
+        }
+      },
+      "id": "e565b2b5-5bcc-457d-b2f6-1af8fd15fcb3",
+      "name": "Daily Dashboard Update",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.3,
+      "position": [
+        -1504,
+        288
+      ]
+    },
+    {
+      "parameters": {
+        "documentId": {
+          "__rl": true,
+          "value": "1nmfF1WcBR4-xx99TaZWSvjJgGCtODOFHpghe-hH2uP0",
+          "mode": "list",
+          "cachedResultName": "Client CRM",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1nmfF1WcBR4-xx99TaZWSvjJgGCtODOFHpghe-hH2uP0/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "gid=0",
+          "mode": "list",
+          "cachedResultName": "Sheet1",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1nmfF1WcBR4-xx99TaZWSvjJgGCtODOFHpghe-hH2uP0/edit#gid=0"
+        },
+        "options": {}
+      },
+      "id": "fd9ea7fb-196b-43a7-964e-f48f6415aa6a",
+      "name": "Read All Customers",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        -1280,
+        288
+      ],
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "YOUR_CREDENTIAL_ID",
+          "name": "Google Sheets account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsCode": "const customers = $input.all();\n\n// Initialize metrics\nlet totalCustomers = customers.length;\nlet completedOnboarding = 0;\nlet pendingDocuments = 0;\nlet totalDaysSinceSignup = 0;\n\n// Process each customer\nfor (const item of customers) {\n  const data = item.json;\n\n  // Onboarding completion\n  if (data[\"Status\"] === \"Completed\" || data[\"Docs Completed\"] === \"Yes\") {\n    completedOnboarding++;\n  }\n\n  // Pending documents\n  if (data[\"Docs Completed\"] === \"No\") {\n    pendingDocuments++;\n  }\n\n  // Days since signup\n  if (data[\"Start Date\"]) {\n    const startDate = new Date(data[\"Start Date\"]);\n    const today = new Date();\n    const daysSince = Math.floor((today - startDate) / (1000 * 60 * 60 * 24));\n    totalDaysSinceSignup += daysSince;\n  }\n}\n\n// Calculate averages & rates\nconst avgDaysSinceSignup = totalCustomers > 0\n  ? Math.round(totalDaysSinceSignup / totalCustomers)\n  : 0;\n\nconst completionRate = totalCustomers > 0\n  ? Math.round((completedOnboarding / totalCustomers) * 100)\n  : 0;\n\n// Output\nreturn [{\n  json: {\n    totalCustomers,\n    completedOnboarding,\n    pendingDocuments,\n    inProgress: totalCustomers - completedOnboarding,\n    avgDaysSinceSignup,\n    completionRate,\n    lastUpdated: new Date().toISOString()\n  }\n}];\n"
+      },
+      "id": "aac3d4e0-2cfe-4d59-95b3-7bb02630fb72",
+      "name": "Calculate Pipeline Status",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -1056,
+        288
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "update",
+        "documentId": {
+          "__rl": true,
+          "value": "1nmfF1WcBR4-xx99TaZWSvjJgGCtODOFHpghe-hH2uP0",
+          "mode": "list",
+          "cachedResultName": "Client CRM",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1nmfF1WcBR4-xx99TaZWSvjJgGCtODOFHpghe-hH2uP0/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "gid=0",
+          "mode": "list",
+          "cachedResultName": "Sheet1",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1nmfF1WcBR4-xx99TaZWSvjJgGCtODOFHpghe-hH2uP0/edit#gid=0"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "Client ID": "={{ $('Read All Customers').item.json['Client ID'] }}",
+            "row_number": 0,
+            "Company": "={{ $('Read All Customers').item.json.Company }}",
+            "Contact Name": "={{ $('Read All Customers').item.json['Contact Name'] }}",
+            "Email": "={{ $('Read All Customers').item.json.Email }}",
+            "Phone": "={{ $('Read All Customers').item.json.Phone }}",
+            "Industry": "={{ $('Read All Customers').item.json.Industry }}",
+            "Source": "={{ $('Read All Customers').item.json.Source }}",
+            "Status": "={{ $('Read All Customers').item.json.Status }}",
+            "Start Date": "={{ $('Read All Customers').item.json['Start Date'] }}",
+            "Docs Sent": "={{ $('Read All Customers').item.json['Docs Sent'] }}",
+            "Docs Completed": "={{ $('Read All Customers').item.json['Docs Completed'] }}",
+            "Onboarding Deadline": "={{ $('Read All Customers').item.json['Onboarding Deadline'] }}",
+            "Day 1 Email": "={{ $('Read All Customers').item.json['Day 1 Email'] }}",
+            "Day 3 Email": "={{ $('Read All Customers').item.json['Day 3 Email'] }}",
+            "Day 7 Email": "={{ $('Read All Customers').item.json['Day 7 Email'] }}",
+            "Notes": "={{ $('Read All Customers').item.json.Notes }}",
+            "Payment Status": "={{ $('Read All Customers').item.json['Payment Status'] }}",
+            "Form Link": "={{ $('Read All Customers').item.json['Form Link'] }}",
+            "Priority": "={{ $('Read All Customers').item.json.Priority }}",
+            "Plan": "={{ $('Read All Customers').item.json.Plan }}",
+            "Monthly Value": "={{ $('Read All Customers').item.json['Monthly Value'] }}"
+          },
+          "matchingColumns": [
+            "Client ID"
+          ],
+          "schema": [
+            {
+              "id": "Client ID",
+              "displayName": "Client ID",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Company",
+              "displayName": "Company",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Contact Name",
+              "displayName": "Contact Name",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Email",
+              "displayName": "Email",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Phone",
+              "displayName": "Phone",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Industry",
+              "displayName": "Industry",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Source",
+              "displayName": "Source",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Status",
+              "displayName": "Status",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Start Date",
+              "displayName": "Start Date",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Docs Sent",
+              "displayName": "Docs Sent",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Docs Completed",
+              "displayName": "Docs Completed",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Onboarding Deadline",
+              "displayName": "Onboarding Deadline",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Day 1 Email",
+              "displayName": "Day 1 Email",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Day 3 Email",
+              "displayName": "Day 3 Email",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Day 7 Email",
+              "displayName": "Day 7 Email",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Notes",
+              "displayName": "Notes",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Priority",
+              "displayName": "Priority",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Plan",
+              "displayName": "Plan",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Monthly Value",
+              "displayName": "Monthly Value",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Payment Status",
+              "displayName": "Payment Status",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Form Link",
+              "displayName": "Form Link",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "row_number",
+              "displayName": "row_number",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "number",
+              "canBeUsedToMatch": true,
+              "readOnly": true,
+              "removed": false
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "id": "a1104c85-0dac-444b-ac2e-0074fcb8fde8",
+      "name": "Update Dashboard",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        -832,
+        288
+      ],
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "YOUR_CREDENTIAL_ID",
+          "name": "Google Sheets account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "pollTimes": {
+          "item": [
+            {
+              "mode": "everyMinute"
+            }
+          ]
+        },
+        "documentId": {
+          "__rl": true,
+          "value": "1nmfF1WcBR4-xx99TaZWSvjJgGCtODOFHpghe-hH2uP0",
+          "mode": "list",
+          "cachedResultName": "Client CRM",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1nmfF1WcBR4-xx99TaZWSvjJgGCtODOFHpghe-hH2uP0/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "gid=0",
+          "mode": "list",
+          "cachedResultName": "Sheet1",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1nmfF1WcBR4-xx99TaZWSvjJgGCtODOFHpghe-hH2uP0/edit#gid=0"
+        },
+        "event": "rowAdded",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheetsTrigger",
+      "typeVersion": 1,
+      "position": [
+        -2528,
+        176
+      ],
+      "id": "ae90e406-ce09-47a3-b72d-d76218531f78",
+      "name": "New Client Added",
+      "credentials": {
+        "googleSheetsTriggerOAuth2Api": {
+          "id": "YOUR_CREDENTIAL_ID",
+          "name": "Google Sheets Trigger account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "amount": 2,
+        "unit": "days"
+      },
+      "id": "63d3307e-e542-473a-8e0e-2696961f6f21",
+      "name": "Wait 2 Days",
+      "type": "n8n-nodes-base.wait",
+      "typeVersion": 1.1,
+      "position": [
+        -1248,
+        80
+      ],
+      "webhookId": "c0edbbb4-81a3-45b0-a7c4-131cbc6d2319",
+      "disabled": true
+    },
+    {
+      "parameters": {
+        "amount": 3,
+        "unit": "days"
+      },
+      "id": "d7ad2b50-ad5a-48c2-81e6-fde37af3bbc0",
+      "name": "Wait 3 Days",
+      "type": "n8n-nodes-base.wait",
+      "typeVersion": 1.1,
+      "position": [
+        -448,
+        80
+      ],
+      "webhookId": "941c58af-b5f1-4f16-9db3-4b65aa42d71d",
+      "disabled": true
+    },
+    {
+      "parameters": {
+        "content": "",
+        "height": 512,
+        "width": 3776,
+        "color": 3
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "position": [
+        -2624,
+        -48
+      ],
+      "typeVersion": 1,
+      "id": "f311fd1a-534b-4e93-96e7-4aa84b3e6a35",
+      "name": "Sticky Note"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Workflow Configuration": {
+      "main": [
+        [
+          {
+            "node": "Store Customer Data",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Prepare Slack Message",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Store Customer Data": {
+      "main": [
+        [
+          {
+            "node": "Generate Welcome Email",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Generate Welcome Email": {
+      "main": [
+        [
+          {
+            "node": "Send Day 1 Email",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Send Day 1 Email": {
+      "main": [
+        [
+          {
+            "node": "Wait 2 Days",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Generate Day 3 Email": {
+      "main": [
+        [
+          {
+            "node": "Send Day 3 Email with Form",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Send Day 3 Email with Form": {
+      "main": [
+        [
+          {
+            "node": "Wait 3 Days",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Check Form Completion": {
+      "main": [
+        [
+          {
+            "node": "Send Reminder Email",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Wait Until Day 7",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Send Reminder Email": {
+      "main": [
+        [
+          {
+            "node": "Wait Until Day 7",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Wait Until Day 7": {
+      "main": [
+        [
+          {
+            "node": "Generate Day 7 Email",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Generate Day 7 Email": {
+      "main": [
+        [
+          {
+            "node": "Send Day 7 Email",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Prepare Slack Message": {
+      "main": [
+        [
+          {
+            "node": "Notify Account Manager",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Daily Dashboard Update": {
+      "main": [
+        [
+          {
+            "node": "Read All Customers",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Read All Customers": {
+      "main": [
+        [
+          {
+            "node": "Calculate Pipeline Status",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Calculate Pipeline Status": {
+      "main": [
+        [
+          {
+            "node": "Update Dashboard",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "New Client Added": {
+      "main": [
+        [
+          {
+            "node": "Workflow Configuration",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Wait 2 Days": {
+      "main": [
+        [
+          {
+            "node": "Generate Day 3 Email",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Wait 3 Days": {
+      "main": [
+        [
+          {
+            "node": "Check Form Completion",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "versionId": "YOUR_VERSION_ID",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "4a9a9da65c58c85cefd95687cebd0b670efbc374e2869d312f92d2cb685c6216"
+  },
+  "id": "YOUR_WORKFLOW_ID",
+  "tags": [
+    {
+      "updatedAt": "2025-09-27T12:17:20.606Z",
+      "createdAt": "2025-09-27T12:17:20.606Z",
+      "id": "IHbW93lnskVosZse",
+      "name": "CRM Automation"
+    },
+    {
+      "updatedAt": "2026-01-13T19:42:36.038Z",
+      "createdAt": "2026-01-13T19:42:36.038Z",
+      "id": "K2gxTuBy8TsuGHb6",
+      "name": "Team Alerts"
+    },
+    {
+      "updatedAt": "2026-01-13T19:42:28.443Z",
+      "createdAt": "2026-01-13T19:42:28.443Z",
+      "id": "ODbcVigKp9KrVBcJ",
+      "name": "Smart Follow-ups"
+    },
+    {
+      "updatedAt": "2025-09-27T12:17:20.583Z",
+      "createdAt": "2025-09-27T12:17:20.583Z",
+      "id": "dVC2gbtmY2mTvwCo",
+      "name": "AI Powered"
+    }
+  ]
+}
