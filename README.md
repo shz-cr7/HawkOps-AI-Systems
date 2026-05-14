@@ -113,4 +113,4 @@ Before importing, set up the following credentials in your n8n instance:
 ## Part of HawkOps AI Systems
 
 This workflow is one component of the HawkOps AI client operations infrastructure.  
-More systems: [github.com/yourusername/hawkops-ai-systems](https://github.com/yourusername/hawkops-ai-systems)
+More systems: https://shahzaan.framer.website
